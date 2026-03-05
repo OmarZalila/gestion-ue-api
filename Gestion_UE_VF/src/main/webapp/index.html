@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>API Manager</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar" id="sidebar">
+
+        <div class="logo">
+            API Manager
+        </div>
+
+        <div class="menu">
+
+            <h4 class="menu-title">UNITÉS</h4>
+
+            <button onclick="showSection('listUE')">
+                <span class="icon">📄</span>
+                <span class="text">Lister UE</span>
+            </button>
+
+            <button onclick="showSection('addUE')">
+                <span class="icon">➕</span>
+                <span class="text">Ajouter UE</span>
+            </button>
+
+            <button onclick="showSection('updateUE')">
+                <span class="icon">✏️</span>
+                <span class="text">Modifier UE</span>
+            </button>
+
+            <button onclick="showSection('deleteUE')">
+                <span class="icon">🗑</span>
+                <span class="text">Supprimer UE</span>
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- CONTENT -->
+
+    <div class="content">
+
+        <div class="topbar">
+
+            <button class="toggle" onclick="toggleMenu()">
+                ☰
+            </button>
+
+            <h1>Gestion API</h1>
+
+        </div>
+
+        <div id="section">
+
+            <div class="welcome">
+
+                <h2>Bienvenue</h2>
+
+                <p>
+                    Interface pour tester votre API REST.
+                </p>
+
+                <ul>
+                    <li>Consulter les UE</li>
+                    <li>Ajouter une UE</li>
+                    <li>Modifier une UE</li>
+                    <li>Supprimer une UE</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/app.js"></script>
+
+<script>
+
+    function toggleMenu(){
+
+        document.getElementById("sidebar").classList.toggle("collapsed");
+
+    }
+
+</script>
+
+</body>
+</html>
